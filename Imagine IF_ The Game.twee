@@ -13,7 +13,9 @@ Imagine IF: The Game
 
 
 :: \ Farce - Confront {"position":"3200,1550","size":"100,100"}
-<img class="fit-picture" src="images/Farce_Confront.png" alt=""><h1 class="sr-only">Confront</h1><h1 class="action-style">You confront Fay angrily.</h1>
+<img class="fit-picture" src="images/Farce_Confront.png" alt="">
+<h1 class="sr-only">Confront</h1>
+<h1 class="action-style">You confront Fay angrily.</h1>
 
 <span class="speech-style">You:</span> Excuse me! You cannot film other patrons in the library. Stop recording now or I’ll have to ask you to leave.
 
@@ -23,7 +25,9 @@ Imagine IF: The Game
 
 
 :: \ Farce - Ignore {"position":"3425,1550","size":"100,100"}
-<img class="fit-picture" src="images/Farce_Ignore.png" alt=""><h1 class="sr-only">Ignore</h1><h1 class="action-style">You ignore Fay. Fay grows louder and starts to make an even bigger scene.</h1>
+<img class="fit-picture" src="images/Farce_Ignore.png" alt="">
+<h1 class="sr-only">Ignore</h1>
+<h1 class="action-style">You ignore Fay. Fay grows louder and starts to make an even bigger scene.</h1>
 
 
 
@@ -205,7 +209,9 @@ In recent years, calls to restrict collections have resulted in a signficant ris
 
 
 :: Dilemma - Chaos End Card (Ignore) {"position":"1900,3300","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt=""><h1 class="sr-only">The End</h1>Thanks for choosing chaos! We're glad that you experimented with this option to see what would happen. As you've now discovered, choosing chaos can lead to challenges for you and your library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
+ <img src="images/the_end.png" width="200" height="auto" alt="">
+ <h1 class="sr-only">The End</h1>
+ Thanks for choosing chaos! We're glad that you experimented with this option to see what would happen. As you've now discovered, choosing chaos can lead to challenges for you and your library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Play another scenario|Game Start]]
 
@@ -216,7 +222,9 @@ In recent years, calls to restrict collections have resulted in a signficant ris
 
 
 :: Dilemma - Chaos End Card (Revamp) {"position":"1700,3300","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt=""><h1 class="sr-only">The End</h1>Thanks for choosing chaos! We're glad that you experimented with this option to see what would happen. As you've now discovered, choosing chaos can lead to challenges for you and your library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
+ <img src="images/the_end.png" width="200" height="auto" alt="">
+ <h1 class="sr-only">The End</h1>
+ Thanks for choosing chaos! We're glad that you experimented with this option to see what would happen. As you've now discovered, choosing chaos can lead to challenges for you and your library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Play another scenario|Game Start]]
 
@@ -380,7 +388,10 @@ Dr. Yuss is ultimately satisfied, having been given the opportunity be heard.
 
 
 :: Dilemma - Engage (After Policies) {"position":"1800,1850","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_Engage.png" alt=""><h1 class="sr-only">Engage</h1><span class="speech-style">You:</span> If you’d like these books to be considered for formal removal, you’ll need to fill out some forms.
+<img class="fit-picture" src="images/ActionCard_Engage.png" alt="">
+<h1 class="sr-only">Engage</h1>
+
+<span class="speech-style">You:</span> If you’d like these books to be considered for formal removal, you’ll need to fill out some forms.
 
 
 
@@ -398,7 +409,9 @@ Dr. Yuss is ultimately satisfied, having been given the opportunity be heard.
 
 
 :: Dilemma - Engage (Your Move)(After Ignore) {"position":"1200,1800","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_Engage.png" alt=""><h1 class="sr-only">Engage</h1><h1 class="action-style">You decide to engage with Dr. Yuss.</h1>
+<img class="fit-picture" src="images/ActionCard_Engage.png" alt="">
+<h1 class="sr-only">Engage</h1>
+<h1 class="action-style">You decide to engage with Dr. Yuss.</h1>
 
 How do you try to resolve the situation?
 
@@ -451,7 +464,9 @@ A library's collection development team collaborates with library staff to manag
 
 
 :: Dilemma - Good End Card (After Ignore) {"position":"900,3300","size":"100,100"}
-<img src="images/the_end.png" width="200" height="auto" alt=""><h1 class="sr-only">The End</h1>Congratulations on successfully navigating a challenging scenario! You started off on the wrong foot by ignoring the patron, but then switched tactics. When you engaged, you chose a great option that often leads to positive outcomes. Your choice ultimately de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.<br><br>Would you like to go back and practice your patron interaction skills?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice more skills|Dilemma - Practice Skills (Your Move)]]
+<img src="images/the_end.png" width="200" height="auto" alt="">
+<h1 class="sr-only">The End</h1>
+Congratulations on successfully navigating a challenging scenario! You started off on the wrong foot by ignoring the patron, but then switched tactics. When you engaged, you chose a great option that often leads to positive outcomes. Your choice ultimately de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.<br><br>Would you like to go back and practice your patron interaction skills?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice more skills|Dilemma - Practice Skills (Your Move)]]
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Play another scenario|Game Start]]
 
@@ -461,7 +476,9 @@ A library's collection development team collaborates with library staff to manag
 
 
 :: Dilemma - Ignore {"position":"1500,1500","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_Ignore.png" alt=""><h1 class="sr-only">Ignore</h1><h1 class="action-style">You ignore Dr. Yuss and begin speaking with another patron.</h1>
+<img class="fit-picture" src="images/ActionCard_Ignore.png" alt="">
+<h1 class="sr-only">Ignore</h1>
+<h1 class="action-style">You ignore Dr. Yuss and begin speaking with another patron.</h1>
 
 
 
@@ -521,7 +538,9 @@ Do you continue to ignore Dr. Yuss, calmly engage with Dr. Yuss, or print out th
 
 
 :: Dilemma - Listen Actively {"position":"475,2400","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_ActiveListening.png" alt=""><h1 class="sr-only">Listen actively</h1><h1 class="action-style">You listen actively to Dr. Yuss's concerns.</h1>
+<img class="fit-picture" src="images/ActionCard_ActiveListening.png" alt="">
+<h1 class="sr-only">Listen actively</h1>
+<h1 class="action-style">You listen actively to Dr. Yuss's concerns.</h1>
 
 When actively listening to Dr. Yuss, it’s important to focus on the intent and purpose of the points raised. Pay attention to body language and give encouraging verbal cues. You might also ask questions or encourage Dr. Yuss to clarify or paraphrase.
 
@@ -533,7 +552,9 @@ Try to refrain from expressing judgment. Then summarize, share, and reflect on w
 
 
 :: Dilemma - Listen Actively (After Ignore) {"position":"1025,2200","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_ActiveListening.png" alt=""><h1 class="sr-only">Listen actively</h1><h1 class="action-style">You listen actively to Dr. Yuss's concerns.</h1>
+<img class="fit-picture" src="images/ActionCard_ActiveListening.png" alt="">
+<h1 class="sr-only">Listen actively</h1>
+<h1 class="action-style">You listen actively to Dr. Yuss's concerns.</h1>
 
 When actively listening to Dr. Yuss, it’s important to focus on the intent and purpose of the points raised. Pay attention to body language and give encouraging verbal cues. You might also ask questions or encourage Dr. Yuss to clarify or paraphrase.
 
@@ -592,7 +613,9 @@ You've navigated a challenging scenario and chose a viable option. However, it c
 
 
 :: Dilemma - Mid End Card (Disengage and Forms) {"position":"1225,3300","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt=""><h1 class="sr-only">The End</h1>You've navigated a challenging scenario and chose a viable option. However, it ended in a less-than-ideal outcome because your choice can ultimately lead to patrons feeling unheard or even disrespected. This unfortunately fails to build the relationship between the patron and the library.
+ <img src="images/the_end.png" width="200" height="auto" alt="">
+ <h1 class="sr-only">The End</h1>
+ You've navigated a challenging scenario and chose a viable option. However, it ended in a less-than-ideal outcome because your choice can ultimately lead to patrons feeling unheard or even disrespected. This unfortunately fails to build the relationship between the patron and the library.
 <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Play another scenario|Game Start]]
@@ -604,7 +627,9 @@ You've navigated a challenging scenario and chose a viable option. However, it c
 
 
 :: Dilemma - Practice Skills (Your Move) {"position":"300,2125","size":"100,100"}
-<img class="fit-picture" src="images/Dilemma_PracticeSkills.png" alt=""><h1 class="sr-only">Engage</h1><h1 class="action-style">You decide to practice your patron interaction skills.</h1>
+<img class="fit-picture" src="images/Dilemma_PracticeSkills.png" alt="">
+<h1 class="sr-only">Engage</h1>
+<h1 class="action-style">You decide to practice your patron interaction skills.</h1>
 
 Which skill do you use to try to resolve the situation?
 
@@ -672,7 +697,9 @@ Congratulations on successfully navigating a challenging scenario! You chose a g
 
 
 :: Dilemma - Print Forms (Explain Policies)) {"position":"800,2300","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_ExplainLibraryPolicy.png" alt=""><h1 class="sr-only">Explain library policy</h1><span class="speech-style">You:</span> I appreciate your concern, Dr. Yuss. Once you fill out the form, our director will respond to you within 15 business days. If you’re not happy with the response, you can appeal to the Library Board of Trustees.
+<img class="fit-picture" src="images/ActionCard_ExplainLibraryPolicy.png" alt="">
+<h1 class="sr-only">Explain library policy</h1>
+<span class="speech-style">You:</span> I appreciate your concern, Dr. Yuss. Once you fill out the form, our director will respond to you within 15 business days. If you’re not happy with the response, you can appeal to the Library Board of Trustees.
 
 
 
@@ -698,7 +725,9 @@ Do you patiently continue to explain the reconsideration policies, offer Dr. Yus
 
 
 :: Dilemma - Print reconsideration Forms {"position":"800,1525","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_PrintChallengeForms.png" alt=""><h1 class="sr-only">Print reconsideration forms</h1><span class="speech-style">You:</span> Dr. Yuss, here is a packet of materials that includes the library’s mission statement, selection policy, the Request for Review of Library Materials form, and the Library Bill of Rights! 
+<img class="fit-picture" src="images/ActionCard_PrintChallengeForms.png" alt="">
+<h1 class="sr-only">Print reconsideration forms</h1>
+<span class="speech-style">You:</span> Dr. Yuss, here is a packet of materials that includes the library’s mission statement, selection policy, the Request for Review of Library Materials form, and the Library Bill of Rights! 
 
 
 
@@ -708,7 +737,9 @@ Do you patiently continue to explain the reconsideration policies, offer Dr. Yus
 
 
 :: Dilemma - Provide Options {"position":"100,2400","size":"100,100"}
-<img class="fit-picture" src="images/Dilemma_ActionCard_ProvideOptions.png" alt=""><h1 class="sr-only">Provide options</h1><h1 class="action-style">You provide Dr. Yuss with options.</h1>
+<img class="fit-picture" src="images/Dilemma_ActionCard_ProvideOptions.png" alt="">
+<h1 class="sr-only">Provide options</h1>
+<h1 class="action-style">You provide Dr. Yuss with options.</h1>
 
 Offering Dr. Yuss a range of options often provides a sense of equity in the conversation. While your answer may be “no,” packaging that “no” as a set of options gives Dr. Yuss the power of choice. 
 
@@ -720,7 +751,9 @@ Allowing patrons to imagine desirable outcomes before escalating a book challeng
 
 
 :: Dilemma - Provide Options (After Ignore) {"position":"1200,2200","size":"100,100"}
-<img class="fit-picture" src="images/Dilemma_ActionCard_ProvideOptions.png" alt=""><h1 class="sr-only">Provide options</h1><h1 class="action-style">You provide Dr. Yuss with options.</h1>
+<img class="fit-picture" src="images/Dilemma_ActionCard_ProvideOptions.png" alt="">
+<h1 class="sr-only">Provide options</h1>
+<h1 class="action-style">You provide Dr. Yuss with options.</h1>
 
 Offering Dr. Yuss a range of options often provides a sense of equity in the conversation. While your answer may be “no,” packaging that “no” as a set of options gives Dr. Yuss the power of choice. 
 
@@ -764,7 +797,9 @@ Allowing patrons to imagine desirable outcomes before escalating a book challeng
 
 
 :: Dilemma - Respectfully Disengage {"position":"1800,2250","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_RespectfullyDisengage.png" alt=""><h1 class="sr-only">Respectfully disengage</h1><h1 class="action-style">You respectfully disengage from the conversation with Dr. Yuss.</h1>
+<img class="fit-picture" src="images/ActionCard_RespectfullyDisengage.png" alt="">
+<h1 class="sr-only">Respectfully disengage</h1>
+<h1 class="action-style">You respectfully disengage from the conversation with Dr. Yuss.</h1>
 
 When disengaging, it is helpful to reframe the last thing the patron said, tell them you will do your best to address their concerns, and quickly say goodbye. 
 
@@ -804,7 +839,8 @@ Library collection development is the process of systematically building the col
 
 :: Dilemma - Revamp Collections {"position":"1975,2225","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_RevampCollections.png" alt="">
-<h1 class="sr-only">Revamp collections</h1><h1 class="action-style">You offer Dr. Yuss a $200 budget to revamp your collections.</span> 
+<h1 class="sr-only">Revamp collections</h1>
+<h1 class="action-style">You offer Dr. Yuss a $200 budget to revamp your collections.</span> 
 
 
 
@@ -852,7 +888,9 @@ Lastly, always try to remember to remain calm and take a breath before answering
 
 
 :: Dilemma - Show Appreciative Curiosity {"position":"300,2400","size":"100,100"}
-<img class="fit-picture" src="images/ActionCard_ShowAppreciativeCuriosity.png" alt=""><h1 class="sr-only">Show appreciative curiosity</h1><h1 class="action-style">You approach Dr. Yuss with appreciative curiosity.</h1>
+<img class="fit-picture" src="images/ActionCard_ShowAppreciativeCuriosity.png" alt="">
+<h1 class="sr-only">Show appreciative curiosity</h1>
+<h1 class="action-style">You approach Dr. Yuss with appreciative curiosity.</h1>
 
 Appreciative curiosity acknowledges patron concerns and expresses gratitude for time spent on providing feedback. When applied gently and calmly, it can de-escalate a conversation as it disarms anger and allows both parties to retain control. It honors First Amendment and professional values.
 
@@ -977,7 +1015,9 @@ Library policies typically incorporate local, state, and/or federal laws. It may
 
 
 :: Farce -  Respectfully Disengage {"position":"3425,1975","size":"100,100"}
-<img class="fit-picture" src="images/Farce_RespectfullyDisengage.png" alt=""><h1 class="sr-only">Respectfully disengage</h1><h1 class="action-style">You respectfully disengage from the conversation with Fay. </h1>
+<img class="fit-picture" src="images/Farce_RespectfullyDisengage.png" alt="">
+<h1 class="sr-only">Respectfully disengage</h1>
+<h1 class="action-style">You respectfully disengage from the conversation with Fay. </h1>
 
 When disengaging, it is helpful to reframe the last thing the patron said, tell them you will do your best to address their concerns, and and quickly say goodbye. 
 
@@ -1003,7 +1043,9 @@ The report also details how these claims can be harmful to minors, given that th
 
 
 :: Farce - Calmly Engage (Your Move)(After Confront) {"position":"4675,1825","size":"100,100"}
-<img class="fit-picture" src="images/Farce_Engage.png" alt=""><h1 class="sr-only">Engage</h1><h1 class="action-style">You calmly engage with Fay.</h1>
+<img class="fit-picture" src="images/Farce_Engage.png" alt="">
+<h1 class="sr-only">Engage</h1>
+<h1 class="action-style">You calmly engage with Fay.</h1>
 
 How do you to try to resolve the situation?
 
@@ -1017,7 +1059,9 @@ How do you to try to resolve the situation?
 
 
 :: Farce - Calmly Engage (Your Move)(After Ignore) {"position":"3975,1725","size":"100,100"}
-<img class="fit-picture" src="images/Farce_Engage.png" alt=""><h1 class="sr-only">Engage</h1><h1 class="action-style">You calmly engage with Fay.</h1>
+<img class="fit-picture" src="images/Farce_Engage.png" alt="">
+<h1 class="sr-only">Engage</h1>
+<h1 class="action-style">You calmly engage with Fay.</h1>
 
 How do you to try to resolve the situation?
 
@@ -1043,7 +1087,9 @@ Thanks for choosing chaos! We're glad that you experimented with this option to 
 
 
 :: Farce - Check Policies {"position":"2775,1550","size":"100,100"}
-<img class="fit-picture" src="images/Farce_CheckPolicies.png" alt="Check Policies"><h1 class="sr-only">Check policies</h1><h1 class="action-style">You check the library's policies and find this passage:</h1>
+<img class="fit-picture" src="images/Farce_CheckPolicies.png" alt="Check Policies">
+<h1 class="sr-only">Check policies</h1>
+<h1 class="action-style">You check the library's policies and find this passage:</h1>
 
 "Code of Conduct — Verbally or physically harassing or threatening other patrons, volunteers, or staff will not be tolerated. Harassment may include, but is not limited to: initiating unwanted conversation; impeding access to or within the building; or other behavior that reasonably can be perceived to be hostile, threatening, intrusive, or offensive."
 
@@ -1108,7 +1154,9 @@ Do you try to de-escalate by calmly engaging with Fay, report Fay to your superv
 
 
 :: Farce - Continue Yelling (Ending) {"position":"3250,2825","size":"100,100"}
-<img class="fit-picture" src="images/Farce_Yell.png" alt=""><h1 class="sr-only">Yell</h1><h1 class="action-style">You continue yelling at Fay.</h1>
+<img class="fit-picture" src="images/Farce_Yell.png" alt="">
+<h1 class="sr-only">Yell</h1>
+<h1 class="action-style">You continue yelling at Fay.</h1>
 
 Your escalation causes Fay to make an even bigger scene, disrupting the library environment for several hours. A video of your interaction goes viral online.
 
@@ -1128,7 +1176,9 @@ Fay is surprised by your calm, positive, and curious attitude. She continues cha
 
 
 :: Farce - Explain Library Policy (Continued) {"position":"2875,1900","size":"100,100"}
-<img class="fit-picture" src="images/Farce_ExplainPolicy.png" alt=""><h1 class="sr-only">Explain library policy</h1><h1 class="move-style">You walk over to Fay and begin to explain library policy to her.</h1>
+<img class="fit-picture" src="images/Farce_ExplainPolicy.png" alt="">
+<h1 class="sr-only">Explain library policy</h1>
+<h1 class="move-style">You walk over to Fay and begin to explain library policy to her.</h1>
 
 Fay tells you she doesn’t care. The [[<span class="info-style">advocacy group</span>|Farce - Explain Library Policy - Pressure Groups (Info)]] that she is a part of told her that she was within her rights to record wherever and whatever she desires inside the library. 
 
@@ -1158,7 +1208,9 @@ For example, Moms for Liberty is a pressure group launched in 2021. They advocat
 
 
 :: Farce - Great End Card {"position":"3900,3300","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt=""><h1 class="sr-only">The End</h1>Congratulations on successfully navigating a challenging scenario! Although you first made some ineffective choices in this interaction, you later changed tactics and chose an option that often leads to positive outcomes with patrons. Your choice ultimately de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.
+ <img src="images/the_end.png" width="200" height="auto" alt="">
+ h1 class="sr-only">The End</h1>
+ Congratulations on successfully navigating a challenging scenario! Although you first made some ineffective choices in this interaction, you later changed tactics and chose an option that often leads to positive outcomes with patrons. Your choice ultimately de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.
 <br><br>Would you like to go back and practice your patron interaction skills?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Farce - Practice Skills (Your Move)]]
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Play another scenario|Game Start]]
@@ -1205,7 +1257,9 @@ Library policies are written documents that dictate how library staff are expect
 
 
 :: Farce - Listen Actively {"position":"3750,2100","size":"100,100"}
-<img class="fit-picture" src="images/Farce_ActiveListening.png" alt=""><h1 class="sr-only">Listen Actively</h1><h1 class="action-style">You listen actively to Fay's concerns.</h1>
+<img class="fit-picture" src="images/Farce_ActiveListening.png" alt="">
+<h1 class="sr-only">Listen Actively</h1>
+<h1 class="action-style">You listen actively to Fay's concerns.</h1>
 
 When actively listening to Fay, it’s important to focus on the intent and purpose of the points raised. Pay attention to body language and give encouraging verbal cues. You might also ask questions or encourage Fay to clarify or paraphrase.
 
@@ -1217,7 +1271,9 @@ Try to refrain from expressing judgment. Then summarize, share, and reflect on w
 
 
 :: Farce - Listen Actively (After Ignore) {"position":"4650,2050","size":"100,100"}
-<img class="fit-picture" src="images/Farce_ActiveListening.png" alt=""><h1 class="sr-only">Listen Actively</h1><h1 class="action-style">You listen actively to Fay's concerns.</h1>
+<img class="fit-picture" src="images/Farce_ActiveListening.png" alt="">
+<h1 class="sr-only">Listen Actively</h1>
+<h1 class="action-style">You listen actively to Fay's concerns.</h1>
 
 When actively listening to Fay, it’s important to focus on the intent and purpose of the points raised. Pay attention to body language and give encouraging verbal cues. You might also ask questions or encourage Fay to clarify or paraphrase.
 
@@ -1273,7 +1329,9 @@ You've navigated a challenging scenario and chose a viable option. However, it e
 
 
 :: Farce - Practice Skills (Listen Actively) {"position":"4625,2775","size":"100,100"}
-<img class="fit-picture" src="images/Farce_ActiveListening.png" alt=""><h1 class="sr-only">Listen Actively</h1><h1 class="action-style">You listen actively to Fay's concerns.</h1>
+<img class="fit-picture" src="images/Farce_ActiveListening.png" alt="">
+<h1 class="sr-only">Listen Actively</h1>
+<h1 class="action-style">You listen actively to Fay's concerns.</h1>
 
 When actively listening to Fay, it’s important to focus on the intent and purpose of the points raised. Pay attention to body language and give encouraging verbal cues. You might also ask questions or encourage Fay to clarify or paraphrase.
 
@@ -1373,7 +1431,9 @@ Which skill do you use to try to resolve the situation?
 
 
 :: Farce - Practice Skills End Card {"position":"4325,3300","size":"100,100"}
-<img src="images/the_end.png" width="200" height="auto" alt=""><h1 class="sr-only">The End</h1>Congratulations on practicing your patron interaction skills! Your choice ultimately de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.
+<img src="images/the_end.png" width="200" height="auto" alt="">
+<h1 class="sr-only">The End</h1>
+Congratulations on practicing your patron interaction skills! Your choice ultimately de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.
 <br><br>Would you like to go back and continue to practice your patron interaction skills?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue practicing|Farce - Practice Skills (Your Move)]]
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Play another scenario|Game Start]]
@@ -1440,7 +1500,9 @@ Allowing patrons to imagine desirable outcomes before escalating a book challeng
 
 
 :: Farce - Report {"position":"2975,2300","size":"100,100"}
-<img class="fit-picture" src="images/Farce_ReporttoSupervisor.png" alt=""><h1 class="sr-only">Report to supervisor</h1><h1 class="action-style">You report Fay to your supervisor, who steps in to handle the situation.</h1>
+<img class="fit-picture" src="images/Farce_ReporttoSupervisor.png" alt="">
+<h1 class="sr-only">Report to supervisor</h1>
+<h1 class="action-style">You report Fay to your supervisor, who steps in to handle the situation.</h1>
 
 Your supervisor shows appreciative curiosity about Fay's concerns, listens actively, and provides Fay with options of how the situation can be resolved.
 
@@ -1472,7 +1534,9 @@ Fay is caught off guard by your supervisor's calm, positive, and curious attitud
 
 
 :: Farce - Research Laws (Continued) {"position":"2675,2050","size":"100,100"}
-<img class="fit-picture" src="images/Farce_Research.png" alt=""><h1 class="sr-only">Research</h1><h1 class="move-style">You approach Fay and explain the library policies and local laws.</h1>
+<img class="fit-picture" src="images/Farce_Research.png" alt="">
+<h1 class="sr-only">Research</h1>
+<h1 class="move-style">You approach Fay and explain the library policies and local laws.</h1>
 
 Fay tells you she doesn’t care. The  [[<span class="info-style">advocacy group</span>|Farce - Research Laws - Pressure Groups (Info)]] that she is a part of told her that she was within her rights to record wherever and whatever she desires inside the library. 
 
@@ -1571,7 +1635,9 @@ You’ve heard about this happening at other libraries but you’ve never experi
 
 
 :: Farce - Show Appreciative Curiosity {"position":"4150,2150","size":"100,100"}
-<img class="fit-picture" src="images/Farce_ShowAppreciativeCuriosity.png" alt=""><h1 class="sr-only">Show Appreciative Curiosity</h1>It's wise to practice expressing appreciative curiosity. Civility rarely goes viral. 
+<img class="fit-picture" src="images/Farce_ShowAppreciativeCuriosity.png" alt="">
+<h1 class="sr-only">Show Appreciative Curiosity</h1>
+It's wise to practice expressing appreciative curiosity. Civility rarely goes viral. 
 
 Expressing curiosity gently and calmly can de-escalate a conversation as it disarms anger and allows both parties to retain control. It honors First Amendment and professional values.
 
@@ -1690,7 +1756,9 @@ The report also details how these claims can be harmful to minors, given that th
 
 
 :: Farce - Yell {"position":"3200,1975","size":"100,100"}
-<img class="fit-picture" src="images/Farce_Yell.png" alt=""><h1 class="sr-only">Yell</h1><h1 class="action-style">You begin yelling at Fay to stop filming. Fay points her camera at you.</h1>
+<img class="fit-picture" src="images/Farce_Yell.png" alt="">
+<h1 class="sr-only">Yell</h1>
+<h1 class="action-style">You begin yelling at Fay to stop filming. Fay points her camera at you.</h1>
 
 <span class="speech-style">Fay:</span> JUST LOOK AT HOW OPPRESSIVE THIS LIBRARY IS! I AM BEING VERBALLY ATTACKED FOR SPEAKING MY MIND!
 
