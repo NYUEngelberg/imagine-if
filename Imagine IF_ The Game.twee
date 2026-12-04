@@ -34,7 +34,6 @@ Imagine IF: The Game
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Farce - Ignore (Continued)]]</span>
 
 
-
 :: Bill Fact 1 {"position":"2375,1125","size":"100,100"}
 <img class="fit-picture" src="images/ForrestSpaulding.png"  alt="Portrait of Forrest Spaulding">
 
@@ -199,7 +198,6 @@ ARSL 2025 Conference Beta Testers
 <img src="images/cc.png"  height="16px" width="16px" alt=""><img src="images/by.png" height="16px" width="16px" alt=""><span style="font-size:20px; position: relative; top: -2px;"> Imagine IF: The Game Copyright © 2026 by Library Futures is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="new">Creative Commons Attribution 4.0 International License</a>.</span>
 
 
-
 :: Current Threats {"position":"1925,1250","size":"100,100"}
 <h1 class="header-style">Current Threats</h1>
 
@@ -213,7 +211,7 @@ In recent years, calls to restrict collections have resulted in a signficant ris
 
 
 :: Dilemma - Chaos End Card (Ignore) {"position":"2325,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
+<img src="images/the_end.png" width="200" height="auto" alt="">
  <h1 class="sr-only">The End</h1>
  Thanks for choosing chaos! We're glad that you experimented with this option to see what would happen. As you've now discovered, choosing chaos can lead to challenges for you and your library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
 
@@ -227,7 +225,7 @@ In recent years, calls to restrict collections have resulted in a signficant ris
 
 
 :: Dilemma - Chaos End Card (Revamp) {"position":"2125,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
+<img src="images/the_end.png" width="200" height="auto" alt="">
  <h1 class="sr-only">The End</h1>
  Thanks for choosing chaos! We're glad that you experimented with this option to see what would happen. As you've now discovered, choosing chaos can lead to challenges for you and your library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
 
@@ -532,9 +530,6 @@ Do you continue to ignore Dr. Yuss, calmly engage with Dr. Yuss, or print out th
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Return to game|Dilemma - Ignore (Your Move)]]</span>
 
 
-
-
-
 :: Dilemma - Ignore Further (Ending) {"position":"1925,2275","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_Ignore.png" alt="alt">
 
@@ -543,7 +538,6 @@ Do you continue to ignore Dr. Yuss, calmly engage with Dr. Yuss, or print out th
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Dilemma - Dr. Yuss Unsatisfied (Ending)]]</span>
-
 
 
 :: Dilemma - Listen Actively {"position":"900,2675","size":"100,100"}
@@ -609,7 +603,7 @@ Try to refrain from expressing judgment. Then summarize, share, and reflect on w
 
 
 :: Dilemma - Mid End Card (Consult) {"position":"1925,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
+<img src="images/the_end.png" width="200" height="auto" alt="">
 <h1 class="sr-only">The End</h1>
 You've navigated a challenging scenario and chose a viable option. However, it can end in a less-than-ideal outcome because it puts your collection development team on the spot, disregards the formal reconsideration process, and can give the impression that the library will handle all complaints immediately. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
 
@@ -622,9 +616,8 @@ You've navigated a challenging scenario and chose a viable option. However, it c
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbspGet in touch|Get in touch]]
 
 
-
 :: Dilemma - Mid End Card (Disengage and Forms) {"position":"1650,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
+<img src="images/the_end.png" width="200" height="auto" alt="">
  <h1 class="sr-only">The End</h1>
  You've navigated a challenging scenario and chose a viable option. However, it ended in a less-than-ideal outcome because your choice can ultimately lead to patrons feeling unheard or even disrespected. This unfortunately fails to build the relationship between the patron and the library.
 <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Dilemma - Practice Skills (Your Move)]]
@@ -655,7 +648,7 @@ Which skill do you use to try to resolve the situation?
 
 
 :: Dilemma - Practice Skills End Card {"position":"725,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
+<img src="images/the_end.png" width="200" height="auto" alt="">
 <h1 class="sr-only">The End</h1>
 Congratulations on successfully navigating a challenging scenario! You chose a great option that often leads to positive outcomes. Your choice  de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.<br><br>Would you like to go back and practice your patron interaction skills?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice more skills|Dilemma - Practice Skills (Your Move)]]
 
@@ -736,8 +729,6 @@ Do you patiently continue to explain the reconsideration policies, offer Dr. Yus
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;&nbsp;Consult the team|Dilemma - Consult]]
 
 
-
-
 :: Dilemma - Print reconsideration Forms {"position":"1225,1800","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_PrintChallengeForms.png" alt="">
 <h1 class="sr-only">Print reconsideration forms</h1>
@@ -746,8 +737,6 @@ Do you patiently continue to explain the reconsideration policies, offer Dr. Yus
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue |Dilemma - Print Forms (Continued)]]</span>
-
-
 
 
 :: Dilemma - Provide Options {"position":"525,2675","size":"100,100"}
@@ -850,7 +839,6 @@ Library collection development is the process of systematically building the col
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue |Dilemma - Respectfully Disengage (Ending)]]</span>
 
 
-
 :: Dilemma - Revamp Collections {"position":"2400,2500","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_RevampCollections.png" alt="">
 <h1 class="sr-only">Revamp collections</h1>
@@ -915,8 +903,6 @@ However, expressing appreciative curiosity is not always as easy as it seems. Pr
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Dilemma - Show Appreciative Curiosity (Continued)]]</span>
 
 
-
-
 :: Dilemma - Show Appreciative Curiosity (After Ignore) {"position":"1825,2475","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_ShowAppreciativeCuriosity.png" alt="">
 <h1 class="sr-only">Show appreciative curiosity</h1>
@@ -929,8 +915,6 @@ However, expressing appreciative curiosity is not always as easy as it seems. Pr
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Dilemma - Show Appreciative Curiosity (Continued)(After Ignore)]]</span>
-
-
 
 
 :: Dilemma - Show Appreciative Curiosity (Continued) {"position":"725,2875","size":"100,100"}
@@ -1089,7 +1073,7 @@ How do you to try to resolve the situation?
 
 
 :: Farce - Chaos End Card {"position":"3425,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
+<img src="images/the_end.png" width="200" height="auto" alt="">
 <h1 class="sr-only">The End</h1>
 Thanks for choosing chaos! We're glad that you experimented with this option to see what would happen. As you've now discovered, choosing chaos can lead to challenges for you and your library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Farce - Practice Skills (Your Move)]]
 
@@ -1207,8 +1191,6 @@ Her followers ''MUST KNOW THE TRUTH''.
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue |Farce - Research and Explain (Your Move)]]</span>
 
 
-
-
 :: Farce - Explain Library Policy - Pressure Groups (Info) {"position":"3450,2175","size":"100,100"}
 <h1 class="header-style">About Pressure Groups</h1>
 
@@ -1224,8 +1206,8 @@ For example, Moms for Liberty is a pressure group launched in 2021. They advocat
 
 
 :: Farce - Great End Card {"position":"4325,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
- h1 class="sr-only">The End</h1>
+<img src="images/the_end.png" width="200" height="auto" alt="">
+ <h1 class="sr-only">The End</h1>
  Congratulations on successfully navigating a challenging scenario! Although you first made some ineffective choices in this interaction, you later changed tactics and chose an option that often leads to positive outcomes with patrons. Your choice ultimately de-escalated the situation, left the patron feeling heard and respected, and built the relationship between the patron and the library.
 <br><br>Would you like to go back and practice your patron interaction skills?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Farce - Practice Skills (Your Move)]]
 
@@ -1246,7 +1228,6 @@ For example, Moms for Liberty is a pressure group launched in 2021. They advocat
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Farce - Ignore (Your Move)]]</span>
-
 
 
 :: Farce - Ignore (Your Move) {"position":"3850,2100","size":"100,100"}
@@ -1335,7 +1316,7 @@ Try to refrain from expressing judgment. Then summarize, share, and reflect on w
 
 
 :: Farce - Mid End Card {"position":"3900,3575","size":"100,100"}
- <img src="images/the_end.png" width="200" height="auto" alt="">
+<img src="images/the_end.png" width="200" height="auto" alt="">
 <h1 class="sr-only">The End</h1>
 You've navigated a challenging scenario and chose a viable option. However, it ended in a less-than-ideal outcome because this choice can  lead to patrons feeling unheard or even disrespected. This unfortunately fails to build the relationship between the patron and the library. <br><br>Would you like to go back and practice some patron interaction skills to improve your outcome?<br><br>[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Practice skills|Farce - Practice Skills (Your Move)]]
 
@@ -1571,7 +1552,6 @@ Her followers ''MUST KNOW THE TRUTH''.
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue |Farce - Research and Explain (Your Move)]]</span>
 
 
-
 :: Farce - Research Laws - Pressure Groups (Info) {"position":"2925,2300","size":"100,100"}
 <h1 class="header-style">About Pressure Groups</h1>
 
@@ -1802,7 +1782,7 @@ Do you continue yelling at Fay, report Fay to your supervisor, or respectfully d
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;&nbsp;Report Fay|Farce - Report]]</span>
 
-[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;&nbsp;Respectfully disengage|Farce -  Respectfully Disengage]]</span> 
+[[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;&nbsp;Respectfully disengage|Farce -  Respectfully Disengage]]</span>
 
 
 :: Game Start {"position":"2725,1625","size":"100,100"}
@@ -2059,7 +2039,6 @@ Keep in mind that <a href="https://bookriot.com/librarian-criminalization-bills-
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Return to game|Pickle - Recall collection knowledge (Continued further)(After Flustered)]]</span>
 
 
-
 :: Pickle - About Book Reconsideration Forms (Calm) {"position":"5725,3475","size":"100,100"}
 <h1 class="header-style">About Book Reconsideration Forms</h1>
 
@@ -2072,7 +2051,6 @@ Keep in mind that <a href="https://bookriot.com/librarian-criminalization-bills-
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Return to game|Pickle - Recall collection knowledge (Continued further)]]</span>
 
 
-
 :: Pickle - About Book Reconsideration Forms (Flustered) {"position":"6650,3475","size":"100,100"}
 <h1 class="header-style">About Book Reconsideration Forms</h1>
 
@@ -2083,7 +2061,6 @@ Keep in mind that <a href="https://bookriot.com/librarian-criminalization-bills-
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Return to game|Pickle - Make something up (continued)]]</span>
-
 
 
 :: Pickle - About Obscenity (Director Calm) {"position":"5875,2825","size":"100,100"}
@@ -2101,7 +2078,6 @@ People often claim that a book is obscene or harmful when it has a viewpoint the
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Return to game|Pickle - Respond Calmly (Continued Further)]]</span>
 
 
-
 :: Pickle - About Obscenity (Director Flustered) {"position":"6600,2850","size":"100,100"}
 <h1 class="header-style">About Obscenity</h1>
 
@@ -2116,7 +2092,6 @@ People often claim that a book is obscene or harmful when it has a viewpoint the
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Return to game|Pickle - Get Flustered (continued)]]</span>
-
 
 
 :: Pickle - About Obscenity (Michael) {"position":"7625,2775","size":"100,100"}
@@ -2175,7 +2150,6 @@ Keep in mind that <a href="https://bookriot.com/librarian-criminalization-bills-
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Return to game|Pickle - Avoid (Furthermore continued)]]</span>
 
 
-
 :: Pickle - Angry Headline {"position":"6225,4475","size":"100,100"}
 <img class="fit-picture" src="images/Newspaper_Chaos_DropDead.png" alt="Front page of the Sunshine Post newspaper">
 
@@ -2187,7 +2161,6 @@ The subtitle reads:
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Chaos End Card]]</span>
-
 
 
 :: Pickle - Approach cautiously {"position":"6925,1975","size":"100,100"}
@@ -2208,7 +2181,6 @@ The subtitle reads:
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Greet (Continued)]]</span>
 
 
-
 :: Pickle - Avoid {"position":"7325,1975","size":"100,100"}
 <img class="fit-picture" src="images/Librarian_RunningOut_Anywhere.png" alt="Library Director running out of a room">
 
@@ -2219,8 +2191,6 @@ Your lack of media training preparation leads you to make an irrational decision
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Avoid (Continued)]]</span>
-
-
 
 
 :: Pickle - Avoid (Continued even further) {"position":"7325,3075","size":"100,100"}
@@ -2341,7 +2311,6 @@ Would you like to go back and practice your media preparation skills?
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbspGet in touch|Get in touch]]
 
 
-
 :: Pickle - Encourage Supervision {"position":"5825,4225","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_EncourageSupervision.png" alt="">
 <h1 class="sr-only">Encourage Supervision</h1>
@@ -2359,10 +2328,6 @@ Would you like to go back and practice your media preparation skills?
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Positive Headline]]</span>
-
-
-
-
 
 
 :: Pickle - Encourage Supervision (After Recall and Flustered) {"position":"6825,4175","size":"100,100"}
@@ -2384,10 +2349,6 @@ Would you like to go back and practice your media preparation skills?
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Positive Headline (After Initial Flustered)]]</span>
 
 
-
-
-
-
 :: Pickle - Encourage Supervision (Flustered) {"position":"6425,4225","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_EncourageSupervision.png" alt="">
 <h1 class="sr-only">Encourage supervision</h1>
@@ -2405,10 +2366,6 @@ Would you like to go back and practice your media preparation skills?
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Wrong Foot Headline]]</span>
-
-
-
-
 
 
 :: Pickle - Express uncertainty {"position":"6025,4225","size":"100,100"}
@@ -2557,7 +2514,6 @@ Do you respond calmly, get flustered, or make an excuse and leave the interview?
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Greet (Continued)]]</span>
 
 
-
 :: Pickle - Know Your Collection {"position":"6025,5275","size":"100,100"}
 <img class="fit-picture" src="images/ActionCard_KnowCollection.png" alt="">
 <h1 class="sr-only">Know your collection</h1>
@@ -2579,7 +2535,6 @@ Lastly, just because there have been efforts to censor a book, it should not be 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Restart scenario|Pickle - Start Scene]]
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Play another scenario|Game Start]]
-
 
 
 :: Pickle - Leave Interview {"position":"6925,2475","size":"100,100"}
@@ -2628,7 +2583,6 @@ You are caught off-guard by Paige's question. You make up a rapid excuse to leav
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Message to Parents (Your Move)]]</span>
 
 
-
 :: Pickle - Message to Parents (After Flustered) {"position":"6425,3675","size":"100,100"}
 <img class="fit-picture" src="images/Paige_Listening_Anywhere.png" alt="close up on Paige Turner holding a notepad">
 
@@ -2637,7 +2591,6 @@ You are caught off-guard by Paige's question. You make up a rapid excuse to leav
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Message to Parents (Your Move)(After Flustered)]]</span>
-
 
 
 :: Pickle - Message to Parents (After Recall and Flustered) {"position":"6825,3875","size":"100,100"}
@@ -2779,9 +2732,6 @@ Which skill do you want to practice?
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Message to Parents]]</span>
 
 
-
-
-
 :: Pickle - Recall collection knowledge (Continued further)(After Flustered) {"position":"6825,3475","size":"100,100"}
 <img class="fit-picture" src="images/Librarian_ConferenceRoom_Talking.png" alt="Close up on library director talking">
 
@@ -2792,9 +2742,6 @@ Which skill do you want to practice?
 
 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Message to Parents (After Recall and Flustered)]]</span>
-
-
-
 
 
 :: Pickle - Recall collection knowledge (Continued) {"position":"6025,3425","size":"100,100"}
@@ -2904,7 +2851,6 @@ In this scenario, you are the director of the Sunshine Public Library. You’re 
 [[<img src="images/continuearrow.png"  alt=""><span style="position: relative; top: -1px;">&nbsp;Continue|Pickle - Scene Start (Continued)]]</span>
 
 
-
 :: Pickle - Uncertain Headline {"position":"6025,4475","size":"100,100"}
 <img class="fit-picture" src="images/Newspaper_Mid.png" alt="Front page of the Sunshine Post newspaper">
 
@@ -2967,7 +2913,6 @@ This choose-your-own-adventure experience supports public librarians through sce
 
 
 :: StoryStylesheet [stylesheet]
-
 /* Game Font */ 
 
 @import url('https://fonts.googleapis.com/css2?family=Carlito&display=swap');
